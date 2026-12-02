@@ -3,3 +3,15 @@
 *.tfstate.*
 *.tfvars 
 infra/bootstrap/terraform.tfstate
+.venv
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# env files — in case one ever appears
+.env
+.env.*
+
+# dlt
+.dlt/secrets.toml
