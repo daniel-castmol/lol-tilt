@@ -1,11 +1,10 @@
 .terraform/
 *.tfstate
 *.tfstate.*
-*.tfvars 
+*.tfvars
 infra/bootstrap/terraform.tfstate
 .venv
-# python
-.venv/
+
 __pycache__/
 *.pyc
 
@@ -17,4 +16,3 @@ __pycache__/
 .dlt/secrets.toml
 
 orchestration/airflow_home/
-/home/bambino/learning/lol-tilt/orchestration/airflow_home/simple_auth_manager_passwords.json.generated
