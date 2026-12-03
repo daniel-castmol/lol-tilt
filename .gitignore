@@ -15,3 +15,6 @@ __pycache__/
 
 # dlt
 .dlt/secrets.toml
+
+orchestration/airflow_home/
+/home/bambino/learning/lol-tilt/orchestration/airflow_home/simple_auth_manager_passwords.json.generated

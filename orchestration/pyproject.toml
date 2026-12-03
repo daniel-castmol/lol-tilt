@@ -1,0 +1,19 @@
+[project]
+name = "lol-tilt-orchestration"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Daniel Castillo", email = "wanwinsgp@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "apache-airflow==3.1.0",
+]
+
+[project.scripts]
+lol-tilt-orchestration = "lol_tilt_orchestration:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

@@ -1,7 +1,7 @@
 import dlt
 from .riot_client import RiotClient
 
-@dlt.resource(name="matches", write_disposition="merge", primary_key="match_id", max_table_nesting=0)
+@dlt.resource(name="matches", write_disposition="append", primary_key="match_id", max_table_nesting=0)
 def matches(cursor=dlt.sources.incremental("game_end_timestamp", initial_value=0)):
     client = RiotClient()
     puuid = client.puuid_by_riot_id("ProteinMan", "420g")
